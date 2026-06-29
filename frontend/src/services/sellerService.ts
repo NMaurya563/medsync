@@ -1,0 +1,3 @@
+import { repository } from './mockRepository'
+import type { SellerOrderStatus } from '../types'
+export const sellerService = { orders: repository.sellerOrders.list, inventory: repository.inventory.list, updateOrderStatus: async (id: string, status: SellerOrderStatus) => { const items = await repository.sellerOrders.list(); return repository.sellerOrders.save(items.map(item => item.id === id ? { ...item, status } : item)) }, updateInventory: async (id: string, quantity: number) => { const items = await repository.inventory.list(); return repository.inventory.save(items.map(item => item.id === id ? { ...item, quantity } : item)) } }
