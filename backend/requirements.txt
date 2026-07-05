@@ -1,0 +1,16 @@
+fastapi[standard]
+sqlalchemy
+alembic
+psycopg[binary]
+pydantic-settings
+python-dotenv
+pyjwt[crypto]
+pwdlib[argon2]
+email-validator
+python-multipart
+httpx
+pytest
+pytest-asyncio
+ruff
+tzdata
+gunicorn
