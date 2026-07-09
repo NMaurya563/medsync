@@ -1,0 +1,38 @@
+from app.models.domain import (
+    AuthSession,
+    CareLink,
+    Comment,
+    DoseLog,
+    JournalEntry,
+    Meal,
+    Medication,
+    Notification,
+    Order,
+    Passport,
+    PassportShare,
+    Post,
+    PostLike,
+    Product,
+    Vaccine,
+)
+from app.models.user import User, UserRole
+
+__all__ = [
+    "AuthSession",
+    "CareLink",
+    "Comment",
+    "DoseLog",
+    "JournalEntry",
+    "Meal",
+    "Medication",
+    "Notification",
+    "Order",
+    "Passport",
+    "PassportShare",
+    "Post",
+    "PostLike",
+    "Product",
+    "User",
+    "UserRole",
+    "Vaccine",
+]
